@@ -47,10 +47,6 @@ portfolio-risk-analysis/
 ├── data/
 │   └── portfolio_risk_analysis.xlsx
 
-├── visuals/
-
-├── report/
-
 └── README.md
 
 ---
